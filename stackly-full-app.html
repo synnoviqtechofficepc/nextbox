@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%234F46E5'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial, sans-serif' font-weight='bold'%3ESB%3C/text%3E%3C/svg%3E">
-    <titleSunscription Box | Complete Platform</title>
+    <titleSubscription Box | Complete Platform</title>
     
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
@@ -84,7 +84,7 @@
             <div class="flex justify-between items-center h-20">
                 <a href="#" @click.prevent="navigate('home')" class="flex items-center gap-2 group">
                     <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center text-white font-bold text-xl shadow-lg">S</div>
-                    <span class="font-bold text-2xl text-slate-900 dark:text-white tracking-tight">Sunscription Box.</span>
+                    <span class="font-bold text-2xl text-slate-900 dark:text-white tracking-tight">Subscription Box.</span>
                 </a>
                 <div class="hidden md:flex items-center gap-8">
                     <a href="#" @click.prevent="navigate('home')" class="text-sm font-medium hover:text-primary transition dark:text-gray-300 dark:hover:text-white">Home</a>
@@ -125,7 +125,7 @@
                     Curated gear for your <br> <span class="text-gradient">creative workflow.</span>
                 </h1>
                 <p class="text-lg lg:text-xl text-slate-500 mb-8 max-w-2xl mx-auto leading-relaxed animate-fade-in dark:text-gray-400">
-                    Sunscription Box delivers a monthly box of premium tech accessories, desk essentials, and productivity tools directly to your door. Stop searching, start creating.
+                    Subscription Box delivers a monthly box of premium tech accessories, desk essentials, and productivity tools directly to your door. Stop searching, start creating.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in">
                     <button @click="navigate('service')" class="px-8 py-4 rounded-full bg-primary text-white font-bold text-lg hover:bg-indigo-700 transition shadow-xl hover:-translate-y-1">View The Box</button>
@@ -151,7 +151,7 @@
         <section class="py-24 bg-gray-50 text-center dark:bg-slate-900">
             <div class="max-w-3xl mx-auto px-6">
                 <h2 class="text-3xl font-extrabold text-slate-900 mb-6 dark:text-white">Ready to upgrade your setup?</h2>
-                <button @click="navigate('auth')" class="px-8 py-4 bg-dark text-white font-bold rounded-full hover:bg-slate-800 transition shadow-lg dark:bg-white dark:text-slate-900">Join Sunscription Box Today</button>
+                <button @click="navigate('auth')" class="px-8 py-4 bg-dark text-white font-bold rounded-full hover:bg-slate-800 transition shadow-lg dark:bg-white dark:text-slate-900">Join Subscription Box Today</button>
                 <div class="mt-8 text-sm text-gray-400"><a href="#" @click.prevent="navigate('terms')" class="hover:underline">Terms</a> &bull; <a href="#" @click.prevent="navigate('privacy')" class="hover:underline">Privacy</a></div>
             </div>
         </section>
@@ -187,7 +187,7 @@
                     </p>
                     <form @submit.prevent="navigate('dashboard'); notify('Logged in successfully!')" class="space-y-4">
                         <div x-show="mode === 'register'"><input type="text" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary outline-none dark:bg-slate-800 dark:border-slate-700 dark:text-white" placeholder="Full Name"></div>
-                        <input type="email" value="alex@Sunscription Box.com" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary outline-none dark:bg-slate-800 dark:border-slate-700 dark:text-white" placeholder="Email">
+                        <input type="email" value="alex@Subscription Box.com" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary outline-none dark:bg-slate-800 dark:border-slate-700 dark:text-white" placeholder="Email">
                         <input type="password" value="password" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary outline-none dark:bg-slate-800 dark:border-slate-700 dark:text-white" placeholder="Password">
                         <div class="flex justify-between items-center" x-show="mode === 'login'">
                             <label class="flex items-center gap-2 text-sm text-gray-600 dark:text-gray-400"><input type="checkbox" class="rounded text-primary"> Remember me</label>
@@ -203,7 +203,7 @@
 
     <div x-show="view === 'checkout'" class="min-h-screen bg-gray-50 dark:bg-slate-900">
         <div class="bg-white border-b border-gray-200 py-4 px-8 flex justify-between items-center dark:bg-slate-800 dark:border-slate-700">
-            <span class="font-bold text-xl text-slate-900 dark:text-white">Sunscription Box.</span>
+            <span class="font-bold text-xl text-slate-900 dark:text-white">Subscription Box.</span>
             <span class="text-emerald-600 font-bold text-sm flex items-center gap-1"><i class="ph ph-lock-key"></i> Secure</span>
         </div>
         <div class="max-w-6xl mx-auto px-4 py-8 lg:grid lg:grid-cols-12 lg:gap-12">
@@ -255,7 +255,7 @@
 
     <div x-show="view === 'dashboard'" x-cloak class="min-h-screen flex bg-gray-50 dark:bg-slate-900">
         <aside class="w-64 bg-white border-r border-gray-200 hidden lg:flex flex-col fixed h-full z-20 dark:bg-slate-800 dark:border-slate-700">
-            <div class="h-20 flex items-center px-8 border-b border-gray-100 dark:border-slate-700"><span class="text-2xl font-bold text-primary dark:text-white">Sunscription Box.</span></div>
+            <div class="h-20 flex items-center px-8 border-b border-gray-100 dark:border-slate-700"><span class="text-2xl font-bold text-primary dark:text-white">Subscription Box.</span></div>
             <nav class="p-4 space-y-1">
                 <button @click="dashTab = 'overview'" :class="dashTab === 'overview' ? 'bg-indigo-50 text-primary dark:bg-indigo-900/30 dark:text-indigo-300' : 'text-gray-600 hover:bg-gray-50 dark:text-gray-400 dark:hover:bg-slate-700'" class="w-full flex items-center gap-3 px-4 py-3 text-sm font-bold rounded-xl transition"><i class="ph ph-squares-four text-xl"></i> Overview</button>
                 <button @click="dashTab = 'boxes'" :class="dashTab === 'boxes' ? 'bg-indigo-50 text-primary dark:bg-indigo-900/30 dark:text-indigo-300' : 'text-gray-600 hover:bg-gray-50 dark:text-gray-400 dark:hover:bg-slate-700'" class="w-full flex items-center gap-3 px-4 py-3 text-sm font-bold rounded-xl transition"><i class="ph ph-package text-xl"></i> My Boxes</button>
@@ -267,7 +267,7 @@
 
         <main class="lg:pl-64 flex-1">
             <div class="lg:hidden bg-white p-4 flex justify-between items-center border-b border-gray-200 dark:bg-slate-800 dark:border-slate-700">
-                <span class="font-bold text-xl text-primary dark:text-white">Sunscription Box.</span>
+                <span class="font-bold text-xl text-primary dark:text-white">Subscription Box.</span>
                 <button @click="logout()" class="dark:text-white"><i class="ph ph-sign-out text-xl"></i></button>
             </div>
 
@@ -387,7 +387,7 @@
     <div x-show="view === 'admin'" x-cloak class="min-h-screen flex bg-gray-50 dark:bg-slate-900">
         <aside class="w-64 bg-dark text-gray-400 flex flex-col fixed h-full z-20">
             <div class="h-20 flex items-center px-6 border-b border-gray-800">
-                <span class="text-white font-bold text-xl flex items-center gap-2"><div class="w-5 h-5 rounded bg-primary"></div> Sunscription Box Admin</span>
+                <span class="text-white font-bold text-xl flex items-center gap-2"><div class="w-5 h-5 rounded bg-primary"></div> Subscription Box Admin</span>
             </div>
             <nav class="p-4 space-y-1">
                 <button @click="adminTab = 'analytics'" :class="adminTab === 'analytics' ? 'bg-primary text-white' : 'hover:text-white'" class="w-full flex items-center gap-3 px-3 py-2.5 text-sm font-medium rounded-lg"><i class="ph ph-chart-line-up text-lg"></i> Analytics</button>
@@ -440,7 +440,7 @@
 
     <div x-show="view === 'blog'" x-cloak class="pt-20 min-h-screen">
         <div class="bg-white border-b border-gray-100 py-16 text-center animate-fade-in dark:bg-slate-900 dark:border-slate-800">
-            <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-4 dark:text-white">The Sunscription Box Journal</h1>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-4 dark:text-white">The Subscription Box Journal</h1>
             <p class="text-lg text-gray-500 max-w-xl mx-auto dark:text-gray-400">Insights on productivity, tech, and the art of the perfect desk setup.</p>
         </div>
         <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 lg:grid-cols-12 gap-12">
@@ -487,7 +487,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-2 md:grid-cols-4 gap-12 mb-12">
                 <div class="col-span-2 md:col-span-1">
-                    <span class="text-2xl font-bold tracking-tight">Sunscription Box.</span>
+                    <span class="text-2xl font-bold tracking-tight">Subscription Box.</span>
                     <p class="mt-4 text-slate-400 text-sm">Curating joy, one box at a time.</p>
                     <p class="mt-4 text-xs text-slate-500 font-mono">Powered by ASR</p>
                 </div>
@@ -515,7 +515,7 @@
                 </div>
             </div>
             <div class="border-t border-slate-800 pt-8 text-center text-sm text-slate-500">
-                <p>&copy; 2026 Sunscription Box Inc. All rights reserved.</p>
+                <p>&copy; 2026 Subscription Box Inc. All rights reserved.</p>
             </div>
         </div>
     </footer>
